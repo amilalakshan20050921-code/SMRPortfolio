@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SMR Portfolio - Agri-Based Industry Leaders</title>
+    <style>
+        /* Mulaika sekausum */
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Poppins', sans-serif; }
+        body { background-color: #0d1b18; color: #fff; line-height: 1.6; }
+        
+        /* Menu */
+        header { display: flex; justify-content: space-between; align-items: center; padding: 20px 8%; background-color: #fff; color: #0d1b18; border-bottom: 2px solid #285430; position: sticky; top: 0; z-index: 100; }
+        header span { font-weight: bold; font-size: 1.5rem; }
+        nav ul { list-style: none; display: flex; gap: 20px; }
+        nav a { text-decoration: none; color: #0d1b18; font-weight: 600; font-size: 0.9rem; }
+        nav a:hover { color: #b79457; }
+        
+        /* Main Image and Title */
+        .hero { position: relative; height: 100vh; background-image: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), url('https://ceyagroexports.com/wp-content/uploads/2022/09/Cey-Agro-Exports-Virgin-Coconut-Oil-04.jpg'); background-size: cover; background-position: center; display: flex; flex-direction: column; justify-content: center; align-items: center; color: #fff; text-align: center; }
+        .hero h1 { font-size: 3rem; font-weight: 800; text-transform: uppercase; line-height: 1.2; padding: 0 10%; margin-top: 50px; }
+        .hero p { font-size: 1.2rem; margin-top: 15px; }
+        .hero .btn { background-color: #b79457; color: #fff; text-decoration: none; padding: 15px 30px; border-radius: 5px; margin-top: 30px; font-weight: 600; transition: 0.3s; }
+        .hero .btn:hover { background-color: #96763b; }
+        
+        /* Product Portfolio */
+        .products { padding: 80px 8%; background-color: #0d1b18; border-top: 2px solid #285430; border-bottom: 2px solid #285430; text-align: center; }
+        .products h2 { font-size: 2.5rem; color: #fff; margin-bottom: 10px; }
+        .products p { color: #d1d1d1; font-size: 1rem; margin-bottom: 60px; }
+        .product-grid { display: flex; flex-direction: row; flex-wrap: wrap; justify-content: center; gap: 30px; }
+        .product-card { background-color: #fff; color: #0d1b18; padding: 30px; border-radius: 10px; text-align: center; box-shadow: 0 4px 6px rgba(0,0,0,0.3); border-left: 5px solid #b79457; flex: 1; min-width: 280px; max-width: 350px; transition: 0.3s; }
+        .product-card:hover { transform: translateY(-5px); }
+        .product-card h3 { font-size: 1.3rem; margin-top: 15px; margin-bottom: 5px; }
+        .product-card p { font-size: 0.9rem; color: #555; margin-bottom: 20px; }
+        .product-card .btn { background-color: #285430; color: #fff; padding: 10px 20px; text-decoration: none; border-radius: 5px; font-weight: 600; font-size: 0.8rem; display: inline-block; }
+        
+        /* Facilities */
+        .facilities { padding: 80px 8%; background-color: #0d1b18; text-align: center; }
+        .facilities p { color: #285430; text-transform: uppercase; font-weight: 600; }
+        .facilities h2 { font-size: 2.5rem; color: #fff; margin-top: 10px; margin-bottom: 40px; }
+        .facilities-layout { display: flex; justify-content: space-between; align-items: center; gap: 40px; flex-wrap: wrap; }
+        .facilities-text { flex: 1; text-align: left; min-width: 300px; font-size: 1.1rem; }
+        .facilities-image { flex: 1; min-width: 300px; border-radius: 10px; }
+        .facilities-image img { width: 100%; border-radius: 10px; box-shadow: 0 4px 6px rgba(0,0,0,0.3); }
+        
+        /* Contact Form */
+        .contact { padding: 80px 8%; background: linear-gradient(135deg, #102521, #0d1b18); color: #fff; text-align: center; border-top: 2px solid #285430; }
+        .contact h2 { font-size: 2.5rem; margin-bottom: 10px; }
+        .contact p { font-size: 1rem; margin-bottom: 20px; }
+        .contact a { color: #b79457; font-weight: 600; text-decoration: none; margin-bottom: 40px; display: block; }
+        form { background-color: #fff; color: #0d1b18; padding: 30px; border-radius: 10px; box-shadow: 0 4px 6px rgba(0,0,0,0.3); max-width: 600px; margin: 0 auto; text-align: left; }
+        input, textarea { width: 100%; padding: 12px; margin-bottom: 15px; border: 1px solid #ccc; border-radius: 5px; }
+        .form-group { display: flex; gap: 4%; }
+        .form-group input { width: 48%; }
+        .submit-btn { background-color: #b79457; color: #0d1b18; border: none; padding: 15px 30px; font-weight: bold; border-radius: 5px; cursor: pointer; display: block; width: 100%; transition: 0.3s; }
+        .submit-btn:hover { background-color: #96763b; color: #fff; }
+        
+        /* Footer */
+        footer { padding: 30px 8%; background-color: #000; color: #888; display: flex; justify-content: space-between; align-items: center; border-top: 1px solid #222; flex-wrap: wrap; gap: 15px; }
+        footer p { font-size: 0.8rem; }
+        .social-icons a { color: #888; font-size: 1rem; margin-left: 20px; text-decoration: none; }
+        .social-icons a:hover { color: #fff; }
+        
+        /* Gold Icons */
+        .gold-icon { color: #b79457; font-size: 2rem; margin-bottom: 15px; }
+
+        /* Smooth Scroll */
+        html { scroll-behavior: smooth; }
+    </style>
+</head>
+<body>
+
+    <header>
+        <span>SMRPortfolio</span>
+        <nav>
+            <ul>
+                <li><a href="index.html">HOME</a></li>
+                <li><a href="about.html">ABOUT US</a></li>
+                <li><a href="index.html#products">OUR PRODUCTS</a></li>
+                <li><a href="export.html">EXPORT</a></li>
+                <li><a href="careers.html">CAREERS</a></li>
+                <li><a href="index.html#contact">CONTACT US</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <h1>AGRI-BASED INDUSTRY LEADERS GLOBAL REACH</h1>
+        <p>කෘෂි පාදක කර්මාන්තයේ ප්‍රමුඛයෝ - ගෝලීය ව්‍යාප්තිය</p>
+        <a href="#products" class="btn">DISCOVER OUR JOURNEY</a>
+    </section>
+
+    <section class="products" id="products">
+        <h2>PRODUCT PORTFOLIO</h2>
+        <p>Interactive our manufacturing and export company</p>
+        <div class="product-grid">
+            <div class="product-card">
+                <div class="gold-icon">&#128293;</div>
+                <h3>REFINED COCONUT OIL</h3>
+                <p>Refined coconut oil certified for high quality.</p>
+                <a href="#" class="btn">VIEW MORE</a>
+            </div>
+            <div class="product-card">
+                <div class="gold-icon">&#127811;</div>
+                <h3>ORGANIC COCONUT PRODUCTS</h3>
+                <p>Organic coconut oil and virgin products.</p>
+                <a href="#" class="btn">VIEW MORE</a>
+            </div>
+            <div class="product-card">
+                <div class="gold-icon">&#127810;</div>
+                <h3>MARGARINE & FATS</h3>
+                <p>Margarine oils & fats for industrial bakery.</p>
+                <a href="#" class="btn">VIEW MORE</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="facilities">
+        <p>Our Facilities</p>
+        <h2>THE YAKWILA FACTORY</h2>
+        <div class="facilities-layout">
+            <div class="facilities-text">
+                The Yakwila factory emphasizes quality and technology. It is all innovative and environment friendly processes.
+            </div>
+            <div class="facilities-image">
+                <img src="imagesfactory.jpg" alt="SMR Yakwila Factory Aerial View">
+            </div>
+        </div>
+    </section>
+
+    <section class="contact" id="contact">
+        <h2>CONTACT US</h2>
+        <p>We face agroco process Professional portfolio. Connect us to get amazing services.</p>
+        <a href="#">JOB APPLICATION ENQUIRY</a>
+        <form>
+            <div class="form-group">
+                <input type="text" placeholder="First Name" required>
+                <input type="text" placeholder="Last Name" required>
+            </div>
+            <input type="email" placeholder="Email" required>
+            <textarea placeholder="Message" rows="5" required></textarea>
+            <button type="submit" class="submit-btn">SUBMIT</button>
+        </form>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Agro-Export Solutions. All rights reserved. | Developed for portfolio Project</p>
+        <div class="social-icons">
+            <a href="#">FB</a>
+            <a href="#">LI</a>
+            <a href="#">TW</a>
+        </div>
+    </footer>
+
+</body>
+</html>
